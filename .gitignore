@@ -1,0 +1,10 @@
+# Ignore Compiled Binaries
+*.exe
+*.obj
+
+# Ignore Dependencies
+*.dll
+
+# Ignore Editor/UI Clutter
+imgui.ini
+.vscode/
